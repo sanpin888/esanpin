@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gestión Joyería – Todo en Uno</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f2f2f2; margin:0; padding:20px; }
+    h1 { text-align:center; }
+    h2 { margin-top:30px; }
+    table { width:100%; border-collapse: collapse; background:white; margin-top:10px; }
+    th, td { border:1px solid #ccc; padding:8px; text-align:left; }
+    th { background:#eee; }
+    input { width:100%; border:none; padding:6px; }
+    .box { background:white; padding:15px; border-radius:8px; margin-bottom:30px; }
+  </style>
+</head>
+<body>
+
+<h1>Aplicación de Gestión de Joyería</h1>
+
+<div class="box">
+<h2>Empleados y Salarios</h2>
+<table>
+<tr><th>Puesto</th><th>Salario mensual</th></tr>
+<tr><td><input value="Joyero / Artesano joyero"></td><td><input value="1.800 – 2.400 €"></td></tr>
+<tr><td><input value="Joyero aprendiz"></td><td><input value="1.200 – 1.400 €"></td></tr>
+<tr><td><input value="Diseñador de joyas"></td><td><input value="1.700 – 2.300 €"></td></tr>
+<tr><td><input value="Dependiente / Vendedor"></td><td><input value="1.300 – 1.600 €"></td></tr>
+<tr><td><input value="Gerente / Store Manager"></td><td><input value="2.300 – 3.500 €"></td></tr>
+</table>
+<p><b>Gasto mínimo mensual estimado:</b> 24.350 €</p>
+</div>
+
+<div class="box">
+<h2>Proveedores</h2>
+<table>
+<tr><th>Proveedor</th><th>País</th><th>Unidades</th><th>Importe</th></tr>
+<tr><td><input value="Cartier"></td><td><input value="Francia"></td><td><input value="12"></td><td><input value="1.480.000 €"></td></tr>
+<tr><td><input value="Tiffany & Co."></td><td><input value="EE. UU."></td><td><input value="20"></td><td><input value="920.000 €"></td></tr>
+<tr><td><input value="Bulgari"></td><td><input value="Italia"></td><td><input value="15"></td><td><input value="1.250.000 €"></td></tr>
+<tr><td><input value="Harry Winston"></td><td><input value="EE. UU."></td><td><input value="6"></td><td><input value="3.450.000 €"></td></tr>
+</table>
+<p><b>Total proveedores:</b> 11.573.000 €</p>
+</div>
+
+<div class="box">
+<h2>Productos / Stock</h2>
+<table>
+<tr><th>ID</th><th>Categoría</th><th>Producto</th><th>Precio final</th><th>Stock</th></tr>
+<tr><td><input value="J001"></td><td><input value="Anillos"></td><td><input value="Anillo de diamante clásico"></td><td><input value="5.033,6 €"></td><td><input value="10"></td></tr>
+<tr><td><input value="J006"></td><td><input value="Collares"></td><td><input value="Collar de perlas naturales"></td><td><input value="3.678,4 €"></td><td><input value="7"></td></tr>
+<tr><td><input value="J021"></td><td><input value="Relojes"></td><td><input value="Reloj de oro"></td><td><input value="9.486,4 €"></td><td><input value="4"></td></tr>
+</table>
+</div>
+
+<div class="box">
+<h2>Facturación mensual</h2>
+<table>
+<tr><th>Mes</th><th>Total sin IVA</th><th>IVA</th><th>Total con IVA</th></tr>
+<tr><td><input value="Octubre"></td><td><input value="108.210 €"></td><td><input value="22.724,1 €"></td><td><input value="130.934,1 €"></td></tr>
+<tr><td><input value="Noviembre"></td><td><input value="174.180 €"></td><td><input value="36.577,8 €"></td><td><input value="210.757,8 €"></td></tr>
+</table>
+</div>
+
+<div class="box">
+<h2>Recibos</h2>
+<table>
+<tr><th>Nº Recibo</th><th>Factura</th><th>Método de pago</th><th>Estado</th></tr>
+<tr><td><input value="REC-202510-001"></td><td><input value="ELY-202510-001"></td><td><input value="Tarjeta de crédito"></td><td><input value="Pagado"></td></tr>
+<tr><td><input value="REC-202511-001"></td><td><input value="ELY-202511-001"></td><td><input value="Transferencia bancaria"></td><td><input value="Pagado"></td></tr>
+</table>
+</div>
+
+<p style="text-align:center;">Aplicación editable en un solo archivo HTML – Proyecto Joyería</p>
+
+</body>
+</html>
